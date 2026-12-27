@@ -1,0 +1,8 @@
+# The registry this index belongs to. Read by nothing yet: it states the format for mirrors
+# and tools, the way crates.io's config.json does.
+registry = "https://hoxorion.org/packages"
+api = "https://hoxorion.org/api/v1"
+advisories = "https://github.com/Hoxorion/advisory-db"
+
+# 2: one TOML file per package (1 was JSON lines).
+format = 2
