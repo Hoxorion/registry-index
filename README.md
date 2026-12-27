@@ -122,3 +122,11 @@ version for tools.
 A package that is malicious, infringes a license or impersonates another: use **Report this package** on
 its page on [hoxorion.org](https://hoxorion.org/packages). A security flaw in a package goes
 to the [advisory database](https://github.com/Hoxorion/advisory-db).
+
+<p align="center">
+  <a href="https://feitonobrasil.dev.br">
+    <img src="https://selo.feitonobrasil.dev.br/en/colorido/1x.svg" alt="Made in Brazil" height="56">
+  </a>
+  <br>
+  <sub>Seal by <a href="https://github.com/ctresb/feitonobrasil">Feito no Brasil</a></sub>
+</p>
